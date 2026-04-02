@@ -1,3 +1,5 @@
+"The free tier of LVGL has been exhausted. I only managed to create 10 screens and 150 widgets before stopping—there are still many features left unimplemented. Perhaps I'll come back to complete this project someday, if fate allows."
+
 # LVGL for frame buffer device
 
 Example project to use LVGL with a Linux frame buffer device, for example `/dev/fb0`.
