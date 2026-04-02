@@ -19,19 +19,15 @@ git submodule update --init --recursive
 ## Build the project
 
 ```
-mkdir build
-cd build 
-cmake ..
-make -j
+make
 ```
 
 ## Run the demo application
 
 ```
-cd ../bin
-sudo main
+./build/bin/main
 ```
 
 ## Notes
 
-- The Makefile is broken right now, so Cmake shall be used.
+- The Cmake is broken right now, so Makefile shall be used.
