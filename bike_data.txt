@@ -1,0 +1,6 @@
+BK1001 Occupied 1.5$/h 2 ChongQing
+BK1234 Occupied 1.5$/h 3 ChongQing
+BK1056 Occupied 2$/h 4 ChongQing
+BK2034 Occupied 3$/h 5 Shanghai
+BK2030 Free 4$/h 6 Shanghai
+BK6666 Free 999$/h 7 Shanghai
